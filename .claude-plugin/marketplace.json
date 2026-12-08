@@ -48,6 +48,21 @@
         "source": "github",
         "repo": "pravnyadv/claude-slack"
       }
+    },
+    {
+      "name": "hubspot-php",
+      "description": "Keeps your agent on the pravnyadv/hubspot-php SDK's real API instead of HubSpot's official SDK, and points it at the HubSpot rules it must follow",
+      "author": {
+        "name": "Praveen Yadav"
+      },
+      "license": "MIT",
+      "homepage": "https://github.com/pravnyadv/hubspot-php",
+      "category": "development",
+      "source": {
+        "source": "git-subdir",
+        "url": "pravnyadv/hubspot-php",
+        "path": "plugins/hubspot-php"
+      }
     }
   ]
 }
